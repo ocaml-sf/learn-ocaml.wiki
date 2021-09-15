@@ -8,10 +8,10 @@
 ## Checklist before merging a PR
 
 * The CI checks must be green.
-* Non-trivial PR should have been tested locally (see the [Guidelines](#guidelines-to-fetch-and-test-a-pull-request-say-pr-200-locally) above)
+* Non-trivial PRs should have been tested locally (see the [Guidelines](#guidelines-to-fetch-and-test-a-pull-request-say-pr-200-locally) above).
 * Ideally, the commits messages should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines.  
   This should ease the generation of Release-Notes using [release-please](https://github.com/googleapis/release-please).
-* New user-facing features should be documented in <https://github.com/ocaml-sf/learn-ocaml/tree/master/docs>
+* New user-facing features should be documented within the PR, in directory [docs/](https://github.com/ocaml-sf/learn-ocaml/tree/master/docs).
 
 ## Merging a PR
 
