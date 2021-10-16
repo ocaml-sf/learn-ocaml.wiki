@@ -76,3 +76,5 @@ The aim of this paragraph is to refine/relax the [constraint](https://github.com
     for instance, partially-implemented feature commits, followed by fixups commits (even with a prefix `fix:`) are *not acceptable*,
     given the changelog will ultimately display only one commit for the `feat: Feature title`, so this one should be complete,
     *unless* of course if it can be split in *several sensible atomic commits*.
+
+* Finally, note that for simplicity, **`Release PRs`** should rather be integrated using `Merge/Squash`. See e.g. [PR #442](https://github.com/ocaml-sf/learn-ocaml/pull/442#event-5472470397).
