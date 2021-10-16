@@ -41,6 +41,7 @@ fix(grader): Display negative numbers with mandatory parens; Fix #440
 
 See also:
 
+* [Semantic Versioning](https://semver.org/)
 * [Conventional Commits v1.0.0 Summary](https://www.conventionalcommits.org/en/v1.0.0/#summary)
 * [Angular's Commit Message Format](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
 
