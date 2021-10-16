@@ -15,13 +15,13 @@
 
 ## Conventional Commits Types
 
-As specified in commit [`87bb9b5`](https://github.com/ocaml-sf/learn-ocaml/commit/87bb9b5e838badf872b8d08228e6768ce45710b5), the table below summarizes the commit types (lowercase prefixes before a colon) that are recognized by [release-please](https://github.com/ocaml-sf/learn-ocaml/blob/master/.github/workflows/release.yml):
+As specified in commit [`87bb9b5`](https://github.com/ocaml-sf/learn-ocaml/commit/87bb9b5e838badf872b8d08228e6768ce45710b5), the table below summarizes the commit types (lowercase prefixes before a colon) that are recognized by [the release-please GHA](https://github.com/ocaml-sf/learn-ocaml/blob/master/.github/workflows/release.yml):
 
 | commit type | `CHANGELOG` section title | Comments |
 |-------------|---------------------------|----------|
-| `feat`      | Features                  | Add a new feature (Use `feat!` if it is non-backward compatible) |
+| `feat`      | Features                  | Add a new feature (use `feat!` if it is non-backward compatible) |
 | `fix`       | Bug Fixes                 | Patch a bug |
-| `revert`    | Reverts                   | Revert commit (Include that commit header, SHA1, and motivation) |
+| `revert`    | Reverts                   | Revert commit (include that commit header, SHA1, and motivation) |
 | `perf`      | Performance Improvements  | Change code to improve performance |
 | `refactor`  | Code Refactoring          | Change code without adding a feature nor fixing a bug |
 | `deps`      | Dependencies              | Change external dependencies (e.g., for scopes opam, docker) |
