@@ -60,7 +60,7 @@ But for merging PRs, we should rather use `Merge` or `Merge/Squash`:
 
 ## Conventional Commits and (Merge vs. Merge/Squash)
 
-The aim of this paragraph is to refine/relax the [constraint above](https://github.com/ocaml-sf/learn-ocaml/wiki/Checklist-for-testing-and-merging-a-PR#checklist-before-merging-a-pr) "The commits messages should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines."
+The aim of this paragraph is to refine/relax the [constraint](https://github.com/ocaml-sf/learn-ocaml/wiki/Checklist-for-testing-and-merging-a-PR#checklist-before-merging-a-pr) above "The commits messages should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines."
 
 * First, if `Merge/Squash` looks a sensible choice  
   (e.g. if the PR **contains only one commit**, or only focuses on one topic for which keeping the commits apart does not sound necessary):  
