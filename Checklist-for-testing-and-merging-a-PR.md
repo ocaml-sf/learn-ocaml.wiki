@@ -37,6 +37,8 @@ Here is an [example commit message header](https://github.com/ocaml-sf/learn-oca
 fix(grader): Display negative numbers with mandatory parens; Fix #440
 ```
 
+**TODO:** Recap the rules for commit message headers.
+
 See also:
 
 * [Conventional Commits v1.0.0 Summary](https://www.conventionalcommits.org/en/v1.0.0/#summary)
