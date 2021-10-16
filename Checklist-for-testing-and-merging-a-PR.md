@@ -41,9 +41,9 @@ fix(grader): Display negative numbers with mandatory parens; Fix #440
 
 See also:
 
-* [Semantic Versioning](https://semver.org/)
 * [Conventional Commits v1.0.0 Summary](https://www.conventionalcommits.org/en/v1.0.0/#summary)
 * [Angular's Commit Message Format](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
+* [Semantic Versioning](https://semver.org/)
 
 ## Merging a PR
 
@@ -66,12 +66,12 @@ But for merging PRs, we should rather use `Merge` or `Merge/Squash`:
 The aim of this paragraph is to refine/relax the [constraint](https://github.com/ocaml-sf/learn-ocaml/wiki/Checklist-for-testing-and-merging-a-PR#checklist-before-merging-a-pr) above "The commits messages should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines."
 
 * First, if `Merge/Squash` looks a sensible choice  
-  (e.g. if the PR **contains only one commit**, or only focuses on one topic for which keeping the commits apart does not sound necessary):  
-  the conventional commit constraint is lifted for the PR contributor,  
+  (e.g. if the PR **contains only one commit**, or only focuses on one topic for which keeping the commits apart does not sound necessary),  
+  then the conventional commit constraint is lifted for the PR contributor,  
   given *the Maintainer can easily refine the squashed-commit message*, selecting an appropriate [**commit type**](https://github.com/ocaml-sf/learn-ocaml/wiki/Checklist-for-testing-and-merging-a-PR#conventional-commits-types).
 
 * Next, if `Merge` looks a better choice  
-  (e.g. if the PR contains **several independent commits** that have to be kept for clarity):
+  (e.g. if the PR contains **several independent commits** that have to be kept for clarity),
   * then the Merge commit message does not matter (one could just select the default one);
   * but **each individual commit of the PR should be relevant**:  
     for instance, partially-implemented feature commits, followed by fixups commits (even with a prefix `fix:`) are *not acceptable*,
