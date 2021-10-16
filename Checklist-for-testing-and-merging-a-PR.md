@@ -72,7 +72,7 @@ The aim of this paragraph is to refine/relax the [constraint](https://github.com
 
 * Next, if `Merge` looks a better choice  
   (e.g. if the PR contains **several independent commits** that have to be kept for clarity),
-  * then the Merge commit message does not matter (one could just select the default one);
+  * then the Merge commit message does not matter (the Maintainer could just select the default one);
   * but **each individual commit of the PR should be relevant**:  
     for instance, partially-implemented feature commits, followed by fixups commits (even with a prefix `fix:`) are *not acceptable*,
     given the changelog will ultimately display only one commit for the `feat: Feature title`, so this one should be complete,
