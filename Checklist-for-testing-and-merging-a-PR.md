@@ -13,37 +13,9 @@
 * The commits messages should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines.  
   This is necessary for properly generating the Release-Notes using [release-please](https://github.com/googleapis/release-please).
 
-## Conventional Commits Types
+## Conventional Commits
 
-As specified in commit [`87bb9b5`](https://github.com/ocaml-sf/learn-ocaml/commit/87bb9b5e838badf872b8d08228e6768ce45710b5), the table below summarizes the commit types (lowercase prefixes before a colon) that are recognized by [the release-please GHA](https://github.com/ocaml-sf/learn-ocaml/blob/master/.github/workflows/release.yml):
-
-| commit type | `CHANGELOG` section title | Comments |
-|-------------|---------------------------|----------|
-| `feat`      | Features                  | Add a new feature (use `feat!` if it is non-backward compatible) |
-| `fix`       | Bug Fixes                 | Patch a bug |
-| `revert`    | Reverts                   | Revert commit (include that commit header, SHA1, and motivation) |
-| `perf`      | Performance Improvements  | Change code to improve performance |
-| `refactor`  | Code Refactoring          | Change code without adding a feature nor fixing a bug |
-| `deps`      | Dependencies              | Change external dependencies (e.g., for scopes opam, docker) |
-| `build`     | Build System              | Change the build system (e.g., for scopes dune, make, docker) |
-| `test`      | Tests                     | Add missing tests or correct existing tests |
-| `ci`        | CI/CD                     | Change the CI/CD configuration |
-| `docs`      | Documentation             | Change documentation only |
-| `style`     | Style                     | (hidden by default) Change code without affecting its meaning (white-space, formatting, semi-colons or so) |
-| `chore`     | Miscellaneous Chores      | (hidden by default) Change files unrelated to code, tests, docs, build or ci config |
-
-Here is an [example commit message header](https://github.com/ocaml-sf/learn-ocaml/commit/35941b5ebe8cb2b947cd6010118050a79c6e36f8):
-```
-fix(grader): Display negative numbers with mandatory parens; Fix #440
-```
-
-**TODO:** Recap the rules for commit message headers.
-
-See also:
-
-* [Conventional Commits v1.0.0 Summary](https://www.conventionalcommits.org/en/v1.0.0/#summary)
-* [Angular's Commit Message Format](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
-* [Semantic Versioning](https://semver.org/)
+See the related documentation directly in [`CONTRIBUTING.md`](https://github.com/ocaml-sf/learn-ocaml/blob/master/CONTRIBUTING.md#conventional-commits).
 
 ## Merging a PR
 
@@ -69,6 +41,11 @@ The aim of this paragraph is to refine/relax the [constraint](https://github.com
   (e.g. if the PR **contains only one commit**, or only focuses on one topic for which keeping the commits apart does not sound necessary),  
   then the conventional commit constraint is lifted for the PR contributor,  
   given *the Maintainer can easily refine the squashed-commit message*, selecting an appropriate [**commit type**](https://github.com/ocaml-sf/learn-ocaml/wiki/Checklist-for-testing-and-merging-a-PR#conventional-commits-types).
+
+* Note by the way that **if two pending PRs contain common commits**  
+  (e.g. if the second PR has been created on top of the first one),  
+  then merging the first PR with `Merge/Squash` would always create a conflict with the second PR,  
+  while **a regular `Merge` would not have this drawback**.
 
 * Next, if `Merge` looks a better choice  
   (e.g. if the PR contains **several independent commits** that have to be kept for clarity),
