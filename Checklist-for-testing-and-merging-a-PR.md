@@ -56,3 +56,8 @@ The aim of this paragraph is to refine/relax the [constraint](https://github.com
     *unless* of course if it can be split in *several sensible atomic commits*.
 
 * Finally, note that for simplicity, **`Release PRs`** should rather be integrated using `Merge/Squash`. See e.g. [PR #442](https://github.com/ocaml-sf/learn-ocaml/pull/442#event-5472470397).
+
+## A few useful [labels](https://github.com/ocaml-sf/learn-ocaml/labels)
+
+* [good first issue](https://github.com/ocaml-sf/learn-ocaml/labels/good%20first%20issue) (automatically appears on <https://github.com/ocaml-sf/learn-ocaml/contribute>)
+* [needs: merge of dependency](https://github.com/ocaml-sf/learn-ocaml/labels/needs:%20merge%20of%20dependency) (in case we worry about some PR that should not be merged before other merges, we can add this label)
