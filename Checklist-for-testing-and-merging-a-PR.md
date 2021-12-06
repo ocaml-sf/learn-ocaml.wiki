@@ -47,7 +47,7 @@ The aim of this paragraph is to refine/relax the [constraint](https://github.com
 * First, if `Merge/Squash` looks a sensible choice  
   (e.g. if the PR **contains only one commit**, or only focuses on one topic for which keeping the commits apart does not sound necessary),  
   then the conventional commit constraint is lifted for the PR contributor,  
-  given *the Maintainer can easily refine the squashed-commit message*, selecting an appropriate [**commit type**](https://github.com/ocaml-sf/learn-ocaml/wiki/Checklist-for-testing-and-merging-a-PR#conventional-commits-types).
+  given *the Maintainer can easily refine the squashed-commit message*, selecting an appropriate [**commit type**](https://github.com/ocaml-sf/learn-ocaml/blob/master/CONTRIBUTING.md#conventional-commits-types).
 
 * Note by the way that **if two pending PRs contain common commits**  
   (e.g. if the second PR has been created on top of the first one),  
