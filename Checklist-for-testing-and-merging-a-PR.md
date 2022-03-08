@@ -1,9 +1,8 @@
-## Temporary remark
+## Old remark
 
-* The automatic version bump from `release-please` currently forgets `*.opam.locked` files.
-* This has been reported in <https://github.com/googleapis/release-please/issues/1085>
-* Meanwhile, one needs to do a manual commit similar to [`1f73141`](https://github.com/ocaml-sf/learn-ocaml/commit/1f73141c9b4913ecc6e9869a1959bf95d678b4ce):
-  * within the Release-PR branch (or just after the previous release, in `master` branch)
+* A manual commit bumping the `version` string in `*.opam.locked` used to be necessary (similarly to [`1f73141`](https://github.com/ocaml-sf/learn-ocaml/commit/1f73141c9b4913ecc6e9869a1959bf95d678b4ce)),  
+  within the Release-PR branch, or just after the previous release in `master` branch.
+* This should now be unneeded since [`release-please` v13.5.0](https://github.com/googleapis/release-please/releases/tag/v13.5.0).
 
 ## Guidelines to fetch and test a Pull Request (say, PR #200) locally
 
