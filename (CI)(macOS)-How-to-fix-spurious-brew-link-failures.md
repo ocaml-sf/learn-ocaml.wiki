@@ -2,7 +2,7 @@
 
 * Locate the `Possible conflicting files` part and extract the filenames before each `->`.
 
-* Open a PR similar to **[PR #518](https://github.com/ocaml-sf/learn-ocaml/pull/517)**.
+* Open a PR similar to **[PR #518](https://github.com/ocaml-sf/learn-ocaml/pull/518)**.
 
 Comprehensive example:
 
