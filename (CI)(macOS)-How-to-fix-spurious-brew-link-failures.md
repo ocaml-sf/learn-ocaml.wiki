@@ -34,6 +34,6 @@ Hence:
 * `/usr/local/lib/libtcl8.6.dylib`
 * `/usr/local/lib/libtk8.6.dylib`
 
-And finally add these lines in [.ci-macosx.sh](https://github.com/ocaml-sf/learn-ocaml/blob/master/.ci-macosx.sh):
+Then, add these lines in [.ci-macosx.sh](https://github.com/ocaml-sf/learn-ocaml/blob/master/.ci-macosx.sh):
 
 * https://github.com/ocaml-sf/learn-ocaml/pull/518/files
