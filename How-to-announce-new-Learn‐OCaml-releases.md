@@ -27,7 +27,7 @@ If need be, feel free to open issues in the [Learn-OCaml bug tracker ](https://g
 
 Happy OCaml learning and teaching, and stay tuned for the next release!
 
-Erik Martin-Dorel for the Learn-OCaml team :camel:
+Erik Martin-Dorel for the Learn-OCaml team 🐫
 ```
 
 </details>
