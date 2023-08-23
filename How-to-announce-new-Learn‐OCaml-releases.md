@@ -1,5 +1,7 @@
 ### Post on https://discuss.ocaml.org (e.g. like this [0.15.0](https://discuss.ocaml.org/t/ann-release-of-ocaml-sf-learn-ocaml-0-15-0/12892) post)
 
+**Category** `Ecosystem`, **Tags** `announce`, `teaching`, `learn-ocaml`
+
 <details>
 
 ```
