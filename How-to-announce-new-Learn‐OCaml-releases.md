@@ -11,7 +11,7 @@ We are pleased to announce the latest stable release of [Learn-OCaml](https://gi
 
 Many thanks to all users who contributed bugs reports, fixes, and enhancements!
 
-A comprehensive list of the fixes and enhancements offered by this release is available in [the Release Notes](https://github.com/ocaml-sf/learn-ocaml/releases/tag/v0.15.0) with also gathers static binaries for Linux and macOS, the corresponding [opam-repository pull request](https://github.com/ocaml/opam-repository/pull/24305) is ~~pending~~ merged, and the Docker images of [learn-ocaml](https://hub.docker.com/r/ocamlsf/learn-ocaml/tags) and [learn-ocaml-client](https://hub.docker.com/r/ocamlsf/learn-ocaml-client/tags) are immediately available on Docker Hub.
+A comprehensive list of the fixes and enhancements offered by this release is available in [the Release Notes](https://github.com/ocaml-sf/learn-ocaml/releases/tag/v0.15.0) with also gathers static binaries for Linux and macOS, the corresponding [opam-repository pull request](https://github.com/ocaml/opam-repository/pull/24305) is pending, and the Docker images of [learn-ocaml](https://hub.docker.com/r/ocamlsf/learn-ocaml/tags) and [learn-ocaml-client](https://hub.docker.com/r/ocamlsf/learn-ocaml-client/tags) are immediately available on Docker Hub.
 
 If you happen to maintain a `learn-ocaml` server, we strongly recommend that you update your version to `0.15.0` to benefit from important fixes (including a path traversal vulnerability fix), as well as newest features.
 
