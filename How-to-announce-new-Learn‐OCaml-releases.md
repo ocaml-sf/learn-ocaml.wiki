@@ -23,7 +23,7 @@ From a teacher point-of-view, this release improves the UI/UX for the "teacher t
 
 * see also the [online doc of partition-view](http://ocaml-sf.org/learn-ocaml/howto-classify-students-answers.html) for more details.
 
-If need be, feel free to open issues in the [Learn-OCaml bug tracker ](https://github.com/ocaml-sf/learn-ocaml/issues/new/choose) or the [learn-ocaml.el bug tracker](https://github.com/pfitaxel/learn-ocaml.el/issues), or post in this thread to share comments.
+If need be, feel free to open issues in the [Learn-OCaml bug tracker](https://github.com/ocaml-sf/learn-ocaml/issues/new/choose) or the [learn-ocaml.el bug tracker](https://github.com/pfitaxel/learn-ocaml.el/issues), or post in this thread to share comments.
 
 Happy OCaml learning and teaching, and stay tuned for the next release!
 
