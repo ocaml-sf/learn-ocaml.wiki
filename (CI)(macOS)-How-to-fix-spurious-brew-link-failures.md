@@ -2,7 +2,7 @@
 
 * Locate the `Possible conflicting files` part and extract the filenames before each `->`.
 
-* Open a PR similar to **[PR #518](https://github.com/ocaml-sf/learn-ocaml/pull/518)**.
+* Open a PR similar to **[PR #563](https://github.com/ocaml-sf/learn-ocaml/pull/563)**.
 
 Comprehensive example:
 
@@ -37,3 +37,5 @@ Hence:
 Then, add these lines in [.ci-macosx.sh](https://github.com/ocaml-sf/learn-ocaml/blob/master/.ci-macosx.sh):
 
 * https://github.com/ocaml-sf/learn-ocaml/pull/518/files
+
+Finally, commit (``chore(macos): Fix `brew upgrade` failure``), push, and squash-merge.
