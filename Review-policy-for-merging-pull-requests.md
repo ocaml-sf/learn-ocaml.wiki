@@ -1,6 +1,6 @@
 The learn-ocaml project currently has [3 core co-maintainers](https://github.com/ocaml-sf/learn-ocaml/blob/master/learn-ocaml-client.opam).
 
-The learn-ocaml review policy for merging pull requests currently is as follows:
+The learn-ocaml review policy for merging pull requests currently amounts to the following four rules:
 
 1. If the PR author (who can just as well be a maintainer) has a question on one's own PR  
    (e.g., because there is some need for design/documentation confirmation):
