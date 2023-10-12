@@ -15,9 +15,10 @@ The learn-ocaml review policy for merging pull requests currently is as follows:
    * **Assign** yourself the PR to be merged.
    * Make sure the PR has a **milestone**.
    * **Check** the PR [complies][PR-atomic-commits] with best practices (*atomic commits*, *conventional commits* → [CONTRIBUTING.md][CONTRIBUTING.md]).
+   * **Check** the unit- and integration-tests suite from **CI is green** :heavy_check_mark:
    * **Check** whether the PR must be [merged as is, or squash-merged][PR-merge-or-squash].
  before merging.
-   * Merge the PR!
+   * **Merge** the PR!
 
 [CONTRIBUTING.md]: https://github.com/ocaml-sf/learn-ocaml/blob/master/CONTRIBUTING.md
 [PR-atomic-commits]: https://github.com/ocaml-sf/learn-ocaml/blob/v0.15.0/.github/PULL_REQUEST_TEMPLATE.md?plain=1#L16-L17
