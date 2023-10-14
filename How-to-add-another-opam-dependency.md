@@ -1,6 +1,6 @@
 * Update [learn-ocaml.opam](https://github.com/ocaml-sf/learn-ocaml/blob/master/learn-ocaml.opam) and/or [learn-ocaml-client.opam](https://github.com/ocaml-sf/learn-ocaml/blob/master/learn-ocaml-client.opam)
-* Run `opam pin remove add -n -y -k path learn-ocaml.0.x .`
-* Run `opam pin remove add -n -y -k path learn-ocaml-client.0.x .`
+* Run `opam pin add -n -y -k path learn-ocaml.0.x .`
+* Run `opam pin add -n -y -k path learn-ocaml-client.0.x .`
 * Run `opam install learn-ocaml learn-ocaml-client`
 * (… or `opam install .`)
 * Run `opam lock .`
