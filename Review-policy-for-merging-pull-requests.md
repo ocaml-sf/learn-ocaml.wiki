@@ -1,4 +1,4 @@
-The learn-ocaml project currently has [3 core co-maintainers](https://github.com/ocaml-sf/learn-ocaml/blob/master/learn-ocaml-client.opam).
+The learn-ocaml project currently has [3 core co-maintainers](https://github.com/ocaml-sf/learn-ocaml/blob/master/learn-ocaml.opam).
 
 The learn-ocaml review policy for merging pull requests currently amounts to the following four rules:
 
