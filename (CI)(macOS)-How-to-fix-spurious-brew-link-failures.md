@@ -1,4 +1,4 @@
-* Open the failing log [(Build learn-ocaml on macOS)](https://github.com/ocaml-sf/learn-ocaml/actions/runs/4399781513/jobs/7704548088).
+* Open the failing log ~~[(Build learn-ocaml on macOS)](https://github.com/ocaml-sf/learn-ocaml/actions/runs/4399781513/jobs/7704548088)~~.
 
 * Locate the `Possible conflicting files` part and extract the filenames before each `->`.
 
