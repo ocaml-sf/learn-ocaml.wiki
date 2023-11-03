@@ -34,7 +34,7 @@ Erik Martin-Dorel for the Learn-OCaml team 🐫
 
 Ideally, edit the [GitHub release notes](https://github.com/ocaml-sf/learn-ocaml/releases) to add the **discuss.ocaml.org** link at the beginning.
 
-### Reference the post on [Twitter/X](https://twitter.com/compose/tweet) (e.g. like this [0.15.0](https://twitter.com/ErikMartinDorel/status/1694374767795532276) tweet)
+### Reference the post on [`Twitter/X`](https://twitter.com/compose/tweet) (e.g. like this [0.15.0](https://twitter.com/ErikMartinDorel/status/1694374767795532276) tweet)
 
 <details>
 
