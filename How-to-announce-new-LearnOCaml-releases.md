@@ -41,7 +41,7 @@ Ideally, edit the [GitHub release notes](https://github.com/ocaml-sf/learn-ocaml
 ```
 [ANN] The latest stable release of learn-ocaml.0.15.0 is out! 🐫✨
 It contains important fixes and new features.
-Download the binaries ([https://github.com/ocaml-sf/learn-ocaml/releases/tag/v0.15.0](https://t.co/6eJ2kUNZMN)), pull the Docker image (docker pull ocamlsf/learn-ocaml:0.15.0), or see https://discuss.ocaml.org/t/ann-release-of-ocaml-sf-learn-ocaml-0-15-0/12892
+Download the binaries (https://github.com/ocaml-sf/learn-ocaml/releases/tag/v0.15.0), pull the Docker image (docker pull ocamlsf/learn-ocaml:0.15.0), or see https://discuss.ocaml.org/t/ann-release-of-ocaml-sf-learn-ocaml-0-15-0/12892
 — the Learn-OCaml team
 ```
 
