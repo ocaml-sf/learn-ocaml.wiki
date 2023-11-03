@@ -1,4 +1,4 @@
-### Post on https://discuss.ocaml.org (e.g. like this [0.15.0](https://discuss.ocaml.org/t/ann-release-of-ocaml-sf-learn-ocaml-0-15-0/12892) post)
+### Post on <https://discuss.ocaml.org> (e.g. like this [0.15.0](https://discuss.ocaml.org/t/ann-release-of-ocaml-sf-learn-ocaml-0-15-0/12892) post)
 
 **Category** `Ecosystem`, **Tags** `announce`, `teaching`, `learn-ocaml`
 
@@ -34,7 +34,7 @@ Erik Martin-Dorel for the Learn-OCaml team 🐫
 
 Ideally, edit the GitHub release notes to add the **discuss.ocaml.org** link at the beginning.
 
-### Reference the post on Twitter/X (e.g. like this [0.15.0](https://twitter.com/ErikMartinDorel/status/1694374767795532276) tweet)
+### Reference the post on [Twitter/X](https://twitter.com/compose/tweet) (e.g. like this [0.15.0](https://twitter.com/ErikMartinDorel/status/1694374767795532276) tweet)
 
 <details>
 
@@ -47,7 +47,7 @@ Download the binaries ([https://github.com/ocaml-sf/learn-ocaml/releases/tag/v0.
 
 </details>
 
-### Reference the post on [caml-list] (e.g. like this [0.15.0](https://sympa.inria.fr/sympa/arc/caml-list/2023-08/msg00008.html) mail)
+### Reference the post on `[caml-list]` (e.g. like this [0.15.0](https://sympa.inria.fr/sympa/arc/caml-list/2023-08/msg00008.html) mail)
 
 <details>
 
