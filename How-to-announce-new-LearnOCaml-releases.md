@@ -32,6 +32,8 @@ Erik Martin-Dorel for the Learn-OCaml team 🐫
 
 </details>
 
+Ideally, edit the GitHub release notes to add the **discuss.ocaml.org** link at the beginning.
+
 ### Reference the post on Twitter/X (e.g. like this [0.15.0](https://twitter.com/ErikMartinDorel/status/1694374767795532276) tweet)
 
 <details>
