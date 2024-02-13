@@ -68,3 +68,10 @@ Erik Martin-Dorel for the Learn-OCaml team
 ```
 
 </details>
+
+---
+
+Also:
+
+* Close the corresponding [milestone](https://github.com/ocaml-sf/learn-ocaml/milestones)
+* Push a commit in learn-ocaml-corpus, similar to https://github.com/ocaml-sf/learn-ocaml-corpus/pull/41/files
